@@ -128,7 +128,7 @@ Trage deine Geschäftsdaten ein:
 
 ```
 Michael Schöttler
-schoettler.io | digitales Marketing
+schoettler.io | kreatives digitales Marketing
 Straße der Jungen Pioniere 70
 16767 Leegebruch
 USt-IdNr. DE434468232

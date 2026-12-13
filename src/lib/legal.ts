@@ -6,7 +6,7 @@
  */
 export const OPERATOR = {
   legalName: "Michael Schöttler",
-  businessName: "schoettler.io | digitales Marketing",
+  businessName: "schoettler.io | kreatives digitales Marketing",
   street: "Straße der Jungen Pioniere 70",
   city: "16767 Leegebruch",
   country: "Deutschland",

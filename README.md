@@ -131,7 +131,7 @@ im Header `X-Zaehlmarke-Signature` ausgeliefert. Details unter `/docs`.
 ## Vor dem Livegang
 
 - [x] Anbieterdaten in [`src/lib/legal.ts`](./src/lib/legal.ts) (`OPERATOR`) eingetragen
-      (Michael Schöttler, schoettler.io | digitales Marketing).
+      (Michael Schöttler, schoettler.io | kreatives digitales Marketing).
 - [ ] AGB, Widerruf, AVV und Datenschutz anwaltlich prüfen lassen. Danach `LEGAL_REVIEWED`
       in `src/lib/legal.ts` auf `true` setzen. Der Entwurfshinweis erscheint ohnehin nur
       in der Entwicklung, nie auf der Live-Seite.
